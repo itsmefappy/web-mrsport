@@ -1,0 +1,93 @@
+CATATAN KONTEN WEBSITE MR SPORT
+
+Tanggal: 2026-12-13
+
+1. LOKASI UBAH JUDUL DAN TEKS
+
+Homepage:
+- app/page.tsx
+- Hero, section katalog, manifesto, keunggulan, proses, testimoni, FAQ, CTA akhir.
+
+Hero:
+- components/Hero.tsx
+- Judul utama, deskripsi, tombol, statistik, dan label preset warna.
+
+Katalog:
+- app/katalog/page.tsx
+- Judul, deskripsi, dan catatan bawah katalog.
+- components/CatalogExplorer.tsx untuk label detail, tombol pesan, dan spesifikasi modal.
+
+Printing:
+- app/printing/page.tsx
+- Judul, deskripsi, metode printing, bahan, dan CTA.
+
+Sewa jersey:
+- app/sewa-jersey/page.tsx
+- Judul, deskripsi, tabel jenis jersey, ukuran, tarif, syarat, dan CTA.
+
+Proses produksi:
+- app/proses-produksi/page.tsx
+- Judul, deskripsi, tujuh langkah produksi, catatan, dan CTA.
+
+Partner:
+- app/partner/page.tsx
+- Judul, deskripsi, keuntungan partner, nama klien, dan CTA.
+
+Kontak:
+- app/kontak/page.tsx
+- Judul, deskripsi, alamat, jam operasional, sosial media, dan teks peta.
+
+Header:
+- components/SiteHeader.tsx
+- Menu navigasi dan tombol WhatsApp.
+
+Footer:
+- components/SiteFooter.tsx
+- Tagline, link footer, dan copyright.
+
+Metadata SEO:
+- app/layout.tsx
+- Title, description, keywords, Open Graph, dan data bisnis.
+
+Data umum bisnis:
+- config/site.ts
+- Nama brand, URL, nomor WhatsApp, Instagram, Threads, alamat, dan jam buka.
+
+2. LOKASI GAMBAR
+
+Gambar katalog:
+- Taruh file di public/images/catalog/
+- Contoh: public/images/catalog/rift-01.webp
+- Hubungkan di data/catalog.ts pada properti image:
+  image: "/images/catalog/rift-01.webp"
+
+Jika properti image kosong:
+- Website menampilkan mockup jersey SVG dari components/Jersey.tsx.
+
+Gambar katalog dirender oleh:
+- components/CatalogExplorer.tsx
+
+Gambar hero saat ini:
+- Hero memakai mockup dinamis dari components/Jersey.tsx.
+- Warna dan pola hero diatur di components/Hero.tsx.
+
+Open Graph image:
+- app/opengraph-image.tsx
+
+3. LOKASI WARNA DAN STYLE
+
+- app/globals.css
+- Semua layout, warna, font, responsive, product visual, modal, dan style gambar.
+
+Data warna katalog:
+- data/catalog.ts
+- base: warna utama
+- accent: warna aksen
+- ink: warna teks/nomor
+- pattern: pola jersey
+
+4. CATATAN TEKNIS GAMBAR
+
+CatalogExplorer sekarang memakai next/image, bukan img biasa.
+Gambar lokal di public/ tidak butuh konfigurasi remote image.
+Untuk gambar dari domain luar, tambahkan konfigurasi domain pada next.config.ts.
