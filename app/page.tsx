@@ -6,11 +6,11 @@ import Reveal from "@/components/Reveal";
 import { catalog } from "@/data/catalog";
 
 const wa = whatsappUrl("Halo MR Sport, saya ingin konsultasi jersey custom.");
-const featured = catalog.filter((item) => ["rift-01", "court-v", "pressure"].includes(item.id));
+const featured = catalog.filter((item) => ["rift-01", "pressure", "northside"].includes(item.id));
 
 const testimonials = [
   { quote: "Kami pesan 18 jersey futsal, mockup direvisi dua kali sampai pas. Datang tepat waktu sebelum turnamen kampus.", name: "Tim Futsal Kampus", city: "Sleman" },
-  { quote: "Desainnya dibantu sampai jadi. Bahan adem, printing tidak pecah setelah sering dicuci.", name: "Komunitas Lari", city: "Yogyakarta" },
+  { quote: "Desainnya dibantu sampai jadi. Bahan adem, printing tidak pecah setelah sering dicuci.", name: "Tim Sepak Bola Kampung", city: "Bantul" },
   { quote: "Order mendadak buat event sekolah, tetap selesai sesuai janji. Komunikasinya enak.", name: "OSIS SMA", city: "Bantul" },
 ];
 
@@ -18,7 +18,7 @@ const faqs = [
   { q: "Berapa lama produksi jersey?", a: "Rata-rata 10 hari kerja setelah desain disetujui dan DP masuk. Untuk jumlah besar atau musim ramai, admin akan menginformasikan estimasi pastinya." },
   { q: "Minimal pesan berapa pcs?", a: "Minimal 12 pcs. Setiap pesanan minimal 12 pcs mendapat gratis 1 pcs." },
   { q: "Bisa request desain sendiri?", a: "Bisa. Kirim referensi, logo, atau sket sederhana. Tim desain akan membuatkan mockup untuk disetujui sebelum produksi." },
-  { q: "Bahan apa yang dipakai?", a: "Dry-fit, Milano, dan Benzema. Admin akan memberi rekomendasi bahan sesuai jenis olahraga, budget, dan kebutuhan tim." },
+  { q: "Bahan apa yang dipakai?", a: "Dry-fit, Milano, dan Benzema. Semua cocok untuk sepak bola dan futsal. Admin akan memberi rekomendasi bahan sesuai budget dan kebutuhan tim." },
   { q: "Bisa kirim ke luar Jogja?", a: "Bisa, pengiriman ke seluruh Indonesia. Ongkir menyesuaikan alamat dan berat paket." },
 ];
 
@@ -179,7 +179,7 @@ export default function Home() {
         </div>
         <div className="client-strip">
           <span>PERNAH MELAYANI</span>
-          <div>{["Tim Futsal Kampus", "Komunitas Lari", "SMA & SMK", "Instansi", "EO Event", "Perusahaan"].map((c) => <em key={c}>{c}</em>)}</div>
+          <div>{["Tim Futsal Kampus", "Tim Sepak Bola Kampung", "SSB & Sekolah", "Instansi", "EO Event", "Perusahaan"].map((c) => <em key={c}>{c}</em>)}</div>
         </div>
       </section>
 

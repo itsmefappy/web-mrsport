@@ -4,7 +4,7 @@ import { whatsappUrl } from "@/config/site";
 
 export const metadata: Metadata = { title: "Proses Produksi Jersey 10 Hari", description: "Alur produksi jersey custom MR Sport Apparel: konsultasi, desain, mockup, DP, produksi, pelunasan, pengiriman. Estimasi 10 hari kerja." };
 const steps = [
-  ["Konsultasi", "Ceritakan kebutuhan tim: jenis olahraga, jumlah, bahan, deadline."],
+  ["Konsultasi", "Ceritakan kebutuhan tim sepak bola atau futsal: jumlah, bahan, dan deadline."],
   ["Desain & mockup", "Tim desain menyiapkan mockup berdasarkan referensi kamu."],
   ["Persetujuan", "Revisi sampai desain pas, lalu kamu setujui versi final."],
   ["DP", "Produksi dimulai setelah DP diterima."],

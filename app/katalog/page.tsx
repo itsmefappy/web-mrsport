@@ -4,10 +4,10 @@ import CatalogExplorer from "@/components/CatalogExplorer";
 import { catalog } from "@/data/catalog";
 
 export const metadata: Metadata = {
-  title: "Katalog Jersey Custom — 20 Desain",
-  description: "Lihat katalog jersey custom MR Sport Apparel: sepak bola, futsal, basket, voli, badminton, running, polo, komunitas, jaket training. Semua desain bisa diubah warna, logo, nama, dan nomor.",
+  title: "Katalog Jersey Sepak Bola & Futsal — 6 Desain",
+  description: "Lihat katalog jersey custom MR Sport Apparel untuk sepak bola dan futsal. Semua desain bisa diubah warna, logo, nama, dan nomor.",
   alternates: { canonical: "/katalog" },
-  openGraph: { title: "Katalog Jersey Custom — MR Sport Apparel", description: "20 base desain jersey custom Jogja. Pilih, sesuaikan, pesan lewat WhatsApp." },
+  openGraph: { title: "Katalog Jersey Custom — MR Sport Apparel", description: "6 base desain jersey sepak bola dan futsal custom Jogja. Pilih, sesuaikan, pesan lewat WhatsApp." },
 };
 
 export default function KatalogPage() {
