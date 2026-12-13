@@ -84,9 +84,9 @@ export default function Home() {
             <div className="photo-placeholder">
               <span>PLACEHOLDER FOTO ASLI</span>
               <b>PROSES PRODUKSI<br /><em>MR SPORT</em></b>
-              <i>Ganti dengan foto workshop, mesin printing, atau tim sedang produksi.</i>
+              <i>.</i>
             </div>
-            <p className="photo-caption">Foto asli membuat calon pelanggan lebih percaya. Sementara ini bidang ini disiapkan sebagai penanda.</p>
+            <p className="photo-caption">.</p>
           </div>
         </Reveal>
         <Reveal delay={100}>
